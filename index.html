@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+</head>
+<body class="flex flex-col justify-center items-center">
+    <div class="site-wrap mt-50">
+        <h1 class="text-7xl font-serif my-10">TO DO LIST...........</h1>
+        <form id="toDoForm">
+            <input type="text" placeholder="What will we do next?" class="border-1 p-3 rounded-xl w-150" id="toDoInput" >
+            <button class="bg-blue-500 p-3 rounded-xl text-white">Add Item</button>
+            <span onclick="inputReset()" class="bg-red-500 p-3 rounded-xl text-white">Reset</span>
+        </form>
+        
+    </div>
+    <table class="table-auto border-separate border-spacing-2 mt-10 w-200">
+            <thead class="">
+                <th class="text-3xl">#</th>
+                <th class="text-3xl">ITEM</th>
+                <th class="text-3xl">STATUS</th>
+                <th class="text-3xl">ACTIONS</th>
+            </thead>
+            <tbody id="tableBody">
+                <!-- <tr>
+                    <td></td>
+                    <td class="text-center"></td>
+                    <td>
+                        <div class="border border-red-500 text-center px-3 py-2 rounded-xl">Pending</div>
+                    </td>
+                    <td class="flex justify-center gap-3">
+                        <button class="bg-green-500 rounded-xl px-3 py-2 text-white">Complete</button>
+                        <button class="bg-yellow-500 rounded-xl px-3 py-2 text-white">Edit</button>
+                        <button class="bg-red-500 rounded-xl px-3 py-2 text-white">Remove</button>
+                    </td>
+                </tr> -->
+                <!-- <td>
+                    <form action="">
+                        <input type="text" placeholder=`${items[index].toDoInput}`>
+                        <button>OK</button>
+                        <span class="">Cancel</span>
+                    </form>
+                </td> -->
+            </tbody>
+        </table>
+</body>
+<script src="script.js"></script>
+</html>
